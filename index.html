@@ -2,9 +2,9 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<title>Rosca FC</title>
+<title>El Presi</title>
 <meta name="description" content="Sos el presidente de un club de fútbol. Armás el plantel, manejás la plata, negociás con la federación y rendís cuentas en las elecciones. 352 clubes de Argentina, Brasil, Inglaterra, España, Italia, Alemania y Francia. Gratis, en el navegador.">
-<meta property="og:type" content="website"><meta property="og:title" content="Rosca FC"><meta property="og:description" content="Sos el presidente de un club de fútbol. Armás el plantel, manejás la plata, negociás con la federación y rendís cuentas en las elecciones. 352 clubes de Argentina, Brasil, Inglaterra, España, Italia, Alemania y Francia. Gratis, en el navegador."><meta property="og:url" content="https://beniciomarguery.github.io/rosca-fc/"><meta property="og:image" content="https://beniciomarguery.github.io/rosca-fc/portada.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website"><meta property="og:title" content="El Presi"><meta property="og:description" content="Sos el presidente de un club de fútbol. Armás el plantel, manejás la plata, negociás con la federación y rendís cuentas en las elecciones. 352 clubes de Argentina, Brasil, Inglaterra, España, Italia, Alemania y Francia. Gratis, en el navegador."><meta property="og:url" content="https://beniciomarguery.github.io/rosca-fc/"><meta property="og:image" content="https://beniciomarguery.github.io/rosca-fc/portada.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icono.png"><link rel="apple-touch-icon" href="icono.png"><link rel="manifest" href="app.webmanifest"><link rel="preload" href="archivo.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -17,7 +17,9 @@
 <main id="escenario">
 <div id="mapa"><div class="mundo"><canvas class="base"></canvas><canvas class="anim"></canvas><div class="pins"></div></div></div>
 <button id="prox" hidden></button>
-<button id="cli" data-a="clima" hidden></button>
+<div id="arr"><button id="cli" data-a="clima" hidden></button>
+<button id="rit" data-a="ritmo" aria-label="Cuánto avanza el tiempo" hidden></button>
+<button id="sonb" data-a="sonido" data-sonb aria-label="Música y sonido" hidden></button></div>
 <div class="zm"><button data-z="+" aria-label="Acercar"></button><button data-z="-" aria-label="Alejar"></button></div>
 <div id="coloca"><span>Tocá el lugar del predio donde va el edificio</span><button class="b s x" data-a="cancelar">Cancelar</button></div>
 <section id="lugar"></section>
