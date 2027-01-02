@@ -17,4 +17,9 @@ Gritos de gol, grabados en la cancha, recortados y con el volumen emparejado:
 
 Ambiente de tribuna: Atilio_Sanchez (https://freesound.org/s/402659/, CC BY 4.0), paulw2k (https://freesound.org/s/196461/, CC BY 4.0) y blaukreuz (https://freesound.org/s/189821/, CC0).
 
-Música propia, con los instrumentos de GeneralUser GS, de S. Christian Collins.
+Música, con el volumen emparejado:
+
+- Late Nights: LiQWYD, https://www.free-stock-music.com/liqwyd-late-nights.html, CC BY 3.0
+- Escape (acortado): LiQWYD, https://www.free-stock-music.com/liqwyd-escape.html, CC BY 3.0
+- Asteroid: KV, https://www.free-stock-music.com/kv-asteroid.html, CC BY 4.0
+- Jazz del casino: propio, con los instrumentos de GeneralUser GS, de S. Christian Collins
